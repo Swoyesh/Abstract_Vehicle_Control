@@ -1,0 +1,12 @@
+git+https://github.com/openai/whisper.git 
+torch
+sounddevice
+scipy
+scikit-learn
+ultralytics
+opencv-python
+numpy
+fastapi[standard]
+sentencepiece
+pandas
+xgboost

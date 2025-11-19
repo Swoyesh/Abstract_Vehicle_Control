@@ -1,0 +1,31 @@
+pull over and park next to the traffic cone. {(action:move,destination:traffic cone)}
+drop me off behind the car in the right lane and find the nearest place to park. {(action:move,destination:car in the right lane)}
+make a left turn here into the parking lot and park next to that vehicle. {(action:turn,direction:left)(action:move,destination:vehicle)}
+get a parking spot near the second on the left side. {()}
+move to the right to go around the parked vehicle. {(action:turn,direction:right)(action:move,destination:parked vehicle)}
+find a parking spot near that car ahead. {(action:move,destination:car ahead)}
+pull over behind this bus and stop. once traffic is clear make a you-turn and drive in the opposite direction. {(action:move,destination:bus),(action:stop),(action:turn,direction:around),(move)}
+turn around and park near the car on the right side of the road.
+pull in behind the car in the right lane and speed up.
+turn left and park next to that car
+turn left and pull into that parking lot.
+pull over and park next to that car over on the other side of the road.
+slow down, wait for car to pass, then turn left into parking garage.
+turn left and park next to the car in the distance.
+turn into the parking lot by the car on the right.
+park by the car on the far right.
+turn right and try to park next to that barrier.
+turn right and evade the car coming out of the parking lot.
+follow the car ahead to get out of this parking area.
+stop and let the car in front move out of the way. then take its parking spot.
+stop next to the vehicle parked up ahead.
+find a parking spot next to that barrier.
+turn around and park ahead of that car on the opposite side of the street.
+pull over in front of the vehicle up ahead on the right and park.
+there is a vehicle in front of us. pull over to the right and park in one of the parking spaces close to where that vehicle is now.
+pull over and park near that car on the right
+stop near the car parked up ahead on the left side.
+i wish to park next to that car in front of us. please find a way to get there.
+pull over and park near that car on the left
+slow down, let that car leaving the parking lot go first. then turn left onto the parking lot.
+make a wide left around the car parking and continue straight.
